@@ -67,9 +67,9 @@ ALGORITMO
           3.-Obtener el segundo número (entrada), denominado NUMERO2.
                3.1.-Si NUMERO1 es igual a NUMERO 2 entonces
           4.-Visualizar “son iguales”
-               4.1.-Si NUMERO1 es mayor a NUMERO2 entonces
-               4.2.-NUMERO1 es mayor SINO
-               4.3.-NUMERO2 es mayor
+             4.1.-Si NUMERO1 es mayor a NUMERO2 entonces
+             4.2.-NUMERO1 es mayor SINO
+             4.3.-NUMERO2 es mayor
           5.-Fin
 3.	Algoritmo que realice la operación de una fracción homogénea.(Suma y Resta)
 1.-Inicio
