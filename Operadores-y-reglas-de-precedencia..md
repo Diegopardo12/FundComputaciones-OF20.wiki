@@ -1,0 +1,94 @@
+Universidad Tecnica Particular de Loja
+NOMBRE: Diego Alejandro Pardo Alberca                                                                                          
+FECHA: Loja,21 de octubre de 2019 
+PARALELO: A
+ASIGNATURA: Fundamentos Matematicos.
+TEMA:  Operadores y reglas de precedencia.
+
+•	Desarrollar los ejercicios del libro Felipe Ramirez. Capitulo 5, pág. 83 - Ejercicios 05.01 - 05.02 (1, 2 y 3)
+EJERCICIO 05.01
+
+1.  48 + 25 * 1O / 4 + 5
+
+    48 + 250 / 4 + 5
+  
+    48 + 62.5 + 5
+
+     110.5 + 5
+
+      115
+
+
+2. 5O / 5 > 3O v 2 = 2 
+10 > 30 v 2 = 2
+ F         v     2 = 2
+ F         v      V
+           V
+
+3. (2O + 3O) / (1O * (4 / 2) )
+    (2O+ 3O) / (1O * (2) )
+    (2O + 3O) / (20)
+    (50) / (20)
+      2.5 
+
+
+EJERCICIO  05.02
+
+
+
+
+•	onto o ra  es igual a  Precio Pro  cto  multiplicado por el Precio nitario , menos el onto esc  ento  que  se  haya  autorizado.
+
+               
+
+•	A  tori  a ci  n   re  ito   sólo  es  posible si  onto o  ra  es menor que r ito is onible .
+
+
+
+•	ec   a   o   re  ito  es lo contrario a  A   tori  aci n   r	ito.
+
+
+
+- Desarrollar los ejercicios del libro Farrell, Capitulo 2, pág. 79 - Ejercicios 1, 2 y 3.
+
+
+•	Explique por qué cada uno de los siguientes puede ser o no un nombre de variable adecuado para usted.
+
+a)	D -> no puede ser,no especifica la variable
+b)	Dsctamt-> no especifica nada
+c)	discountAmount-> si puede ser una variable
+d)	discount Amount->las varibles tienen que estar siempre unidas.
+e)	Discount-> si puede ser una variable.
+f)	discountAmountForEachNewCustomer-> no es una variable 
+g)	discountYear2013->no puede ser variable
+h)	2013Discountyear-> las variables siempre comienzan con una letra.
+
+•	Si productCost  y productPrice  son variables numéricas y productName    es una varia- ble de cadena, ¿cuáles de las siguientes declaraciones son asignaciones válidas? Si una declaración no lo es, explique por qué no.
+
+a)	productCost = 100 ->valida
+b)	productPrice = productCost-> valida
+c)	productPrice = productName-> no valida
+d)	productPrice = “24.95”->valida
+e)	15.67 = productCost -> valida
+f)	 productCost = $1,345.52 -> valida
+g)	productCost = productPrice – 10 -> valida
+h)	productName = “tapete para ratón” -> no valida
+i)	productCost + 20 = productPrice -> valida
+j)	productName = 3-inch nails  -> valida
+k)	productName = 43-> no valida
+l)	productName = “44”->no valida
+m)	“99” = productName -> no valida
+n)	productName = brush -> valida
+o)	battery = productName -> valida
+p)	productPrice = productPrice -> valida
+q)	productName = productCost ->  no valida
+
+
+•	Suponga  que income = 8 y expense = 6. ¿Cuál es el valor de cada una de las siguientes expresiones?
+
+
+a)	Income + expense * 2 = 28
+b)	Income + 4 – expense / 2 = 3 
+c)	(income + expense)  * 2  = 28
+d)	Income – 3 * 2 + expense = 16
+e)	4 * ((income - expense) + 2 ) + 10 = 26.
