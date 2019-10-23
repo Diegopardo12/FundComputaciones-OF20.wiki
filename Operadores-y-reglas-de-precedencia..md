@@ -34,21 +34,17 @@ EJERCICIO 05.01
 
 EJERCICIO  05.02
 
+•MontoCompra  es igual a  PrecioProducto  multiplicado por el PrecioUnitario , menos el MontoDescuento  que  se  haya  autorizado.
 
+     MontoCompra   <- (PrecioProducto*PrecioUnitario) -  MontoDescuento       
 
+•AutorizacionCredito  sólo  es  posible si  MontoCompra  es menor que CreditoDisponible.
 
-•	onto o ra  es igual a  Precio Pro  cto  multiplicado por el Precio nitario , menos el onto esc  ento  que  se  haya  autorizado.
+AutorizacionCredito <-  MontoCompra < CreditoDisponible
 
-               
+•RechazoCredito es lo contrario a AutorizacionCredito.
 
-•	A  tori  a ci  n   re  ito   sólo  es  posible si  onto o  ra  es menor que r ito is onible .
-
-
-
-•	ec   a   o   re  ito  es lo contrario a  A   tori  aci n   r	ito.
-
-
-
+RechazoCredito <- AutorizacionCredito
 - Desarrollar los ejercicios del libro Farrell, Capitulo 2, pág. 79 - Ejercicios 1, 2 y 3.
 
 
