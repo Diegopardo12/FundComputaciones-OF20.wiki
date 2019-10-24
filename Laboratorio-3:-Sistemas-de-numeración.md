@@ -1,9 +1,9 @@
-TAREA EXTRACLASE.
-NOMBRE: Diego Alejandro Pardo Alberca.
-FECHA: Loja,14 de octubre de 2019
-PARALELO: A
-MATERIA: Fundamentos Computacionales.
-TEMA:  Sistemas de numeración.
+<h2>TAREA EXTRACLASE</h2>.<br/>
+NOMBRE: Diego Alejandro Pardo Alberca.<br/>
+FECHA: Loja,14 de octubre de 2019<br/>
+PARALELO: A<br/>
+MATERIA: Fundamentos Computacionales.<br/>
+TEMA:  Sistemas de numeración.<br/>
 <!DOCTYPE html>
 <html>
   <head>
@@ -64,30 +64,42 @@ Ejemplos:
 <p>1+1=10</p>
 <p>después se sigue haciendo como si fuera decimal.</p>
 Ejemplos:<br/>
+
 ![suma](https://i2.wp.com/www.ingmecafenix.com/wp-content/uploads/2018/11/Suma-binarios.jpg?ssl=1)
- •RESTA
+
+
+•RESTA
 <p>Las restas básicas:</p>
 <p>1.	0 - 0 = 0</p>
 <p>2.	1 - 0 = 1</p>
 <p>3.	1 - 1 = 0</p>
 <p>4.	0 - 1 = no cabe o se pide prestado al próximo.</p>
 Ejemplos:
+
+![resta](https://i2.wp.com/www.ingmecafenix.com/wp-content/uploads/2018/11/Resta-binaria.jpg?ssl=1)
+
+•MULTIPLICACION
 <p>El algoritmo del producto en binario es igual que en números decimales.</p>
 Ejemplos:<br/>
+
+![multiplicacion](https://i0.wp.com/www.ingmecafenix.com/wp-content/uploads/2018/11/Multiplicaci%C3%B3n-binaria.jpg?ssl=1)
            
      
 •DIVISION 
 <p>La división de números binarios tiene el mismo procedimiento del sistema decimal que conocemos.</p>
 Ejemplos:<br/>
+
+
+![division](https://i1.wp.com/www.ingmecafenix.com/wp-content/uploads/2018/11/Divisi%C3%B3n-binario.jpg?ssl=1)
  
 
-<p>BIBLIOGRAFIA:</p>
-•	http://recursostic.educacion.es/secundaria/edad/4esotecnologia/quincena5/4q2_contenidos_2b.htm<br/>
-•	http://recursostic.educacion.es/secundaria/edad/4esotecnologia/quincena5/4q2_contenidos_2c.htm#<br/>
-•	https://www.ingmecafenix.com/electronica/operaciones-con-numeros-binarios/<br/>
-•	https://www.matesfacil.com/ESO/sistemas-numeracion/base-octal/sistema-numeracion-octal-base-ocho-ejemplos-teoria-propiedades-cambio-base-decimal-ejercicios-resueltos.html<br/>
-•	https://es.slideshare.net/maritzabautista2/sistema-de-numeracin-en-base-5-quinario<br/>
-•	http://platea.pntic.mec.es/~lgonzale/tic/binarios/numeracion.html#Sistemas_de_numeraci%F3n<br/>
+<h2>BIBLIOGRAFIA:</h2>
+•http://recursostic.educacion.es/secundaria/edad/4esotecnologia/quincena5/4q2_contenidos_2b.htm<br/>
+•http://recursostic.educacion.es/secundaria/edad/4esotecnologia/quincena5/4q2_contenidos_2c.htm#<br/>
+•https://www.ingmecafenix.com/electronica/operaciones-con-numeros-binarios/<br/>
+•https://www.matesfacil.com/ESO/sistemas-numeracion/base-octal/sistema-numeracion-octal-base-ocho-ejemplos-teoria-propiedades-cambio-base-decimal-ejercicios-resueltos.html<br/>
+•https://es.slideshare.net/maritzabautista2/sistema-de-numeracin-en-base-5-quinario<br/>
+•http://platea.pntic.mec.es/~lgonzale/tic/binarios/numeracion.html#Sistemas_de_numeraci%F3n<br/>
 
   </body>
 </html>
