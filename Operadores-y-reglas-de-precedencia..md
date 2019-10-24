@@ -108,26 +108,28 @@ e)	4 * ((income - expense) + 2 ) + 10 = 26.
 </tr>
 
 <tr>
+  <td>Correo</td>
+  <td>Ingresar el correo</td>
+  <td>Cadena</td>
+  <td>x(50)[{A-Z},{a-z},{0-9},{@}]</td>
+</tr>
+
+<tr>
+  <td>contraseña</td>
+  <td>Ingresar nueva contraseña</td>
+  <td>Cadena</td>
+  <td>x(20)[{A-Z},{a-z},{0-9}]</td>
+</tr>
+
+<tr>
+  <td>fechanacimiento</td>
+  <td>Ingresar fecha de nacimiento</td>
+  <td>Fecha</td>
+  <td>f(20)[D/M/Y]</td>
+</tr>
+
+<tr>
   <td></td>
-  <td>20</td>
-  <td>16:00 - 20:00</td>
-</tr>
-
-<tr>
-  <td>HTML</td>
-  <td>20</td>
-  <td>16:00 - 20:00</td>
-  <td>
-</tr>
-
-<tr>
-  <td>Dreamweaver</td>
-  <td>60</td>
-  <td>16:00 - 20:00</td>
-</tr>
-
-<tr>
-  <td>Dreamweaver</td>
   <td>60</td>
   <td>16:00 - 20:00</td>
 </tr>
