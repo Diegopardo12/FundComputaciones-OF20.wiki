@@ -1,17 +1,19 @@
-TAREA EXTRACLASE.
-NOMBRE: Diego Alejandro Pardo Alberca.
-FECHA: Loja,14 de octubre de 2019
-PARALELO: A
-MATERIA: Fundamentos Computacionales.
-TEMA:  Algoritmos.
-•	Proponer al menos 3 algoritmos que resuelvan actividades de la vida cotidiana.
-1.	ATOLE         DE MAIZENA 
-1 sobre de maicena.
- 1 raja de canela
-1 l de leche
-4 cucharadas de azúcar 
-1 olla de metal
-ALGORITMO
+<h2>TAREA EXTRACLASE.</h2
+
+
+NOMBRE: Diego Alejandro Pardo Alberca.<br/>
+FECHA: Loja,14 de octubre de 2019<br/>
+PARALELO: A<br/>
+MATERIA: Fundamentos Computacionales.<br/>
+TEMA:  Algoritmos.<br/>
+<p>•Proponer al menos 3 algoritmos que resuelvan actividades de la vida cotidiana.</p>
+1.	ATOLE         DE MAIZENA <br/>
+1 sobre de maicena.<br/>
+ 1 raja de canela<br/>
+1 l de leche<br/>
+4 cucharadas de azúcar<br/> 
+1 olla de metal<br/>
+<p>ALGORITMO</p>
 1.-Inicio
 2.-Encender la estufa.
 3.-Colocar una olla y agregar la leche después ponerla a hervir.
@@ -83,4 +85,4 @@ ALGORITMO
 3.-Realizar el calculo que pida la fracción con los numeradores
 4.-Colocar el mismo denominador en el resultado de la fracción.
 5.-Colocar el mismo numerador sobre el denominador.
-6.-Fin.
+<p>6.-Fin.</p>
