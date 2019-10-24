@@ -50,8 +50,8 @@ RechazoCredito <- AutorizacionCredito
 
 •	Explique por qué cada uno de los siguientes puede ser o no un nombre de variable adecuado para usted.
 
-a)	D -> no puede ser,no especifica la variable
-b)	Dsctamt-> no especifica nada
+a)	D -> si puede ser una variable pero no especifica sobre que es la variable
+b)	Dsctamt->si puede ser una variable.
 c)	discountAmount-> si puede ser una variable
 d)	discount Amount->las varibles tienen que estar siempre unidas.
 e)	Discount-> si puede ser una variable.
@@ -88,3 +88,80 @@ b)	Income + 4 – expense / 2 = 3
 c)	(income + expense)  * 2  = 28
 d)	Income – 3 * 2 + expense = 16
 e)	4 * ((income - expense) + 2 ) + 10 = 26.
+
+<h2>LABORATORIO 4 PARTE 2</h2>
+* Se requiere crear una cuenta de correo electrónico.<br/>
+
+
+<html>
+<head></head>
+<body>
+
+<h1>Listado de cursos</h1>
+
+<table>
+<tr>
+  <td><strong>Nombre de la Variable</strong></td>
+  <td><strong>descripcion</strong></td>
+  <td><strong>Tipo de dato</strong></td>
+  <td><strong>Dominio</strong></td>
+</tr>
+
+<tr>
+  <td></td>
+  <td>20</td>
+  <td>16:00 - 20:00</td>
+</tr>
+
+<tr>
+  <td>HTML</td>
+  <td>20</td>
+  <td>16:00 - 20:00</td>
+  <td>
+</tr>
+
+<tr>
+  <td>Dreamweaver</td>
+  <td>60</td>
+  <td>16:00 - 20:00</td>
+</tr>
+
+<tr>
+  <td>Dreamweaver</td>
+  <td>60</td>
+  <td>16:00 - 20:00</td>
+</tr>
+
+<tr>
+  <td>Dreamweaver</td>
+  <td>60</td>
+  <td>16:00 - 20:00</td>
+</tr>
+
+<tr>
+  <td>Dreamweaver</td>
+  <td>60</td>
+  <td>16:00 - 20:00</td>
+</tr>
+
+<tr>
+  <td>Dreamweaver</td>
+  <td>60</td>
+  <td>16:00 - 20:00</td>
+</tr>
+
+<tr>
+  <td>Dreamweaver</td>
+  <td>60</td>
+  <td>16:00 - 20:00</td>
+</tr>
+
+<tr>
+  <td>Dreamweaver</td>
+  <td>60</td>
+  <td>16:00 - 20:00</td>
+</tr>
+</table>
+
+</body>
+</html>
