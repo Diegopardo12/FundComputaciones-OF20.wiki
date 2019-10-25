@@ -35,8 +35,7 @@ EJERCICIO 05.01
 EJERCICIO  05.02
 
 •MontoCompra  es igual a  PrecioProducto  multiplicado por el PrecioUnitario , menos el MontoDescuento  que  se  haya  autorizado.
-
-     MontoCompra   <- (PrecioProducto*PrecioUnitario) -  MontoDescuento       
+  MontoCompra <-(PrecioProducto*PrecioUnitario) - MontoDescuento       
 
 •AutorizacionCredito  sólo  es  posible si  MontoCompra  es menor que CreditoDisponible.
 
@@ -90,14 +89,12 @@ d)	Income – 3 * 2 + expense = 16
 e)	4 * ((income - expense) + 2 ) + 10 = 26.
 
 <h2>LABORATORIO 4 PARTE 2</h2>
-* Se requiere crear una cuenta de correo electrónico.<br/>
+ <h3>•Se requiere crear una cuenta de correo electrónico.</h3><br/>
 
 
 <html>
 <head></head>
 <body>
-
-<h1>Listado de cursos</h1>
 
 <table>
 <tr>
@@ -129,39 +126,71 @@ e)	4 * ((income - expense) + 2 ) + 10 = 26.
 </tr>
 
 <tr>
-  <td></td>
-  <td>60</td>
-  <td>16:00 - 20:00</td>
+  <td>numercel</td>
+  <td>Ingresar numero celular</td>
+  <td>entero</td>
+  <td>i(16)[1{593},(0-9}]</td>
+</tr>
+
+</table>
+
+</body>
+</html>
+<h2>•	Se requiere resolver una regla de tres simple</h2>
+<html>
+<head></head>
+<body>
+
+
+
+<table>
+<tr>
+  <td><strong>Nombre de la variable</strong></td>
+  <td><strong>Descripcion</strong></td>
+  <td><strong>Tipo de dato</strong></td>
+  <td><strong>Dominio</strong></td>
 </tr>
 
 <tr>
-  <td>Dreamweaver</td>
-  <td>60</td>
-  <td>16:00 - 20:00</td>
+  <td>num_1</td>
+  <td>Ingresar el primer numero</td>
+  <td>Entero</td>
+ <td>i[0-n]</td>
 </tr>
 
 <tr>
-  <td>Dreamweaver</td>
-  <td>60</td>
-  <td>16:00 - 20:00</td>
+  <td>num_2</td>
+  <td>Ingresar el segundo numero</td>
+  <td>Entero</td>
+  <td>i[0-n]</td>
 </tr>
 
 <tr>
-  <td>Dreamweaver</td>
-  <td>60</td>
-  <td>16:00 - 20:00</td>
+  <td>num_3</td>
+  <td>Ingresar en tercer numero</td>
+  <td>Entero</td>
+  <td>i[0-n]</td>
 </tr>
 
 <tr>
-  <td>Dreamweaver</td>
-  <td>60</td>
-  <td>16:00 - 20:00</td>
+  <td>mul2y3</td>
+  <td>Multiplicar el segundo con el tercer numero</td>
+  <td>Entero</td>
+  <td>i[0-n]</td>
 </tr>
 
 <tr>
-  <td>Dreamweaver</td>
-  <td>60</td>
-  <td>16:00 - 20:00</td>
+  <td>divi_1</td>
+  <td>Dividir el resultado de la multiplicacion con el primer numero</td>
+  <td>Entero</td>
+  <td>i[0-n]</td>
+</tr>
+
+<tr>
+  <td>Total</td>
+  <td>Resultado final</td>
+  <td>decimal</td>
+  <td>d[0-n]</td>
 </tr>
 </table>
 
