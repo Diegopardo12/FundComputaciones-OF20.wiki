@@ -174,11 +174,11 @@ Fin.
 </tr>
 
 <tr>
-  <td>4.Dividir el resultado de la multiplicacion para 1</td>
+  <td>4.Dividir el resultado de la multiplicacion para 1 y presentar el valor final de la conversion.</td>
 </tr>
 
 <tr>
-  <td>5.Mostrar el resultado final de la conversion.</td>
+  <td></td>
 </tr>
 
 <tr>
@@ -213,20 +213,14 @@ Fin.
 </tr>
 
 <tr>
-  <td>Div_lt</td>
+  <td> Resul_gal</td>
   <td>division del resultado de la multiplicacion para 1</td>
   <td>d(0-n)</td>
-  <td>proceso</td>
-  <td>Div_lt= Mul_lt/1</td>
+  <td>proceso y salida</td>
+  <td> Resul_gal= Mul_lt/1</td>
 </tr>
 
-<tr>
-  <td>Res_gal</td>
-  <td>Presenta el valor en galones</td>
-  <td>d(0-n)</td>
-  <td>Salida</td>
-  <td></td>
-</tr>
+
 </table>
 </body>
 </html>
@@ -237,22 +231,23 @@ Inicio
 
 //Declaración de variables
 
-litr, galo d[0-n]
+valor_lt d(1-n)
+Mul_lt, Resul_gal d(0-n)
 
 //Inicialización de variables
 
-num<-0, gal<-0
+valor_lt<-0, gal<-0.2642 mul_lt<-0 , Resul_gal<-0 ,
 
-//Proceso de datos
+//Entrada y Salidad de datos
 
-<<Ingresar cantidad de litros
+<<"Ingresar cantidad de litros: " 
 
-litr
+>>valor_lt
 
-mul = (litr * 0.264172)
+Mul_lt = (valor_lt * 0.264172)
 
-galo = (mul / 1)
+Resul_gal= (Mul_lt/ 1)
 
-<<"El resultado de la conversión es: ", + galo
+<<"El resultado de la conversión es: ", +  Resul_gal. 
 
 Fin
