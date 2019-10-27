@@ -84,163 +84,122 @@ num_conex<-conj_ser*(nconj_ser-1)/2
 
 FIN
 
-3.10: NÚMERO TOTAL DE CONEXCIONES ENTRE LOS SERVIDORES DE UNA RED
-INICIO
 
-//Declaración de variables
-
-n, d[0-n]
-
-c, d[0-n]
-
-//Inicialización de variables
-
-c<-0, n<-0
-
-<<"Ingresar el valor del Numero de servidores"
-
-n
-
-<<"Ingresar el valor de Numero total de conexión"
-
-c
-
-//Proceso
-
-c<-n*(n-1)/2
-
-//Salida
-
-<<"Existe un número total de conexión:",
-
-+c
-
-Fin_proc
 
 3.11: CÁLCULO DE LA RESISTENCIA TOTAL DE UN CIRCUITO EN PARALELO.
 INICIO
 
 //Declaración de variables
 
-R1, d[0-n]
+Resis_1, d[0-n]
 
-R2, d[0-n]
+Resis_2, d[0-n]
 
-RT, d[0-n]
+Resis_Totl, d[0-n]
 
 //Inicialización de variables
 
-R1<-0, R2<-0, RT<-0
+Resis_1<-0, Resis_2<-0, Resis_Totl<-0
 
 <<"Ingresar el valor de la resistencia 1"
-
-R1
+>>Resis_1
 
 <<"Ingresar el valor de la resistencia 2"
 
-R2
+>>Resis_2
 
 //Proceso
 
-RT<-1/((1/R1)+(1/R2)
+Resis_Totl<-1/((1/Resis_1)+(1/Resis_2)
 
 //Salida
 
 <<"Para un circuito con dos resistores:",
 
-+R1, +R2,
++ Resis_1, + Resis_2,
 
 <<"conectando en paralelo, la resistencia total es igual a:",
 
-+RT
++ Resis_Totl
 
-Fin_proc
+FIN
 
 3.13: ÁREA DEL TRAPECIO CIRCULAR
 INICIO
 
 //Declaración de variables
 
-R, d[0-n]
+Radio_may, d[0-n]
 
-rM, d[0-n]
+radio_men, d[0-n]
 
-ar<- D,[0-n]
+valor_area<- d,[0-n]
 
-π, d[0-n]
+pi, d[0-n]
 
-g, d[0-n] //Inicialización de variables
+amplit, d[0-n] 
+//Inicialización de variables
 
-R<-0, rM<-0, π<-3,1416, ar<-0, g<-0
+Radio_may<-0, radio_men<-0, pi<-3,1416, valor_area<-0, amplit<-0
 
 <<"Ingresar el valor del radio mayor"
 
-R
+>>Radio_may
 
 <<"Ingresar el valor del radio menor"
 
-rM
+>>radio_men
 
 <<"Ingresa el valor de la amplitud"
 
-g
+>>amplit
 
-//Proceso
-
-ar<-(π*(RrM-rMR)*g)/360
+valor_area<-(pi*(Radio_may-radio_men)*amplit)/360
 
 //Salida
 
-<<"Para un trapecio de radio mayoy y de radio menor iguales a:",
+<<"Para un trapecio de radio mayor y de radio menor iguales a:", + Radio_may, + radio_men
 
-+R, +rM
+<<"Si el trapecio tiene una amplitud en grados de:", + amplit
 
-<<"Si el trapeci tiene una amplitud en grados de:",
-
-+g
-
-<<"El área del trapecio circulr es igual a:",
-
-+ar Fin_proc
+<<"El área del trapecio circulr es igual a:", + valor_area
 
 3.14: CÁLCULO DEL VALOR PRESENTE
 INICIO
 
 //Declaración de variables
 
-c, d[0-n]
+capit, d[0-n]
 
 t, d[0-n]
 
 n, d[0-n]
 
-k, d[0-n]
+invert, d[0-n]
 
-VP, d[0-n]
+Valor_Pres, d[0-n]
 
 //Inicialización de variables
 
-c<-0, t<-7/100, n<-0, k<-0, VP<-0
+capit<-0, t<-7/100, n<-0, invert<-0, Valor_Pres<-0
 
 <<"Ingresar el valor del capital"
 
-c
+>>capit
 
 <<"Ingresar el valor de los números de años
 
-k
+>>invert
 
 //Proceso
 
-VP<- c/(1+t)^k
+Valor_Pres<- capit/(1+t)^invert
 
 //Salida
 
-<<"El valor presente de la inversión es:",
+<<"El valor presente de la inversión es:", + Valor_Pres
 
-+VP
-
-Fin_proc
+FIN
 
 3.15: MÉTODO DE CIFRAMIENTO DEL CESAR.
 INICIO
@@ -259,26 +218,17 @@ d<-0, n<-0, c<-3,1416
 
 <<"Ingresar el valor del dígitos a descifrar"
 
-d
+>>d
 
 <<"Ingresar el valor del desplazamiento"
 
-d
+>>d
 
-//Proceso
+c<-(d + n) mod10
 
-c<-(d+n)mod10
+<<"El dígito de entrada:", + d
 
-//Salida
+<<Cifrado con el método del César con un desplazamiento:", + d
 
-<<"El dígito de entrada:",
-
-+d
-
-<<Cifrado con el método del César con un desplazamiento:",
-
-+d
-
-<<<"El dígito cifrado es igual a:",
-
-+c
+<<<"El dígito cifrado es igual a:", + c.
+FIN
