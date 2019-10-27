@@ -1,11 +1,18 @@
-Ejemplo 3.7 Diseñar un algoritmo para calcular el área de un triángulo
-Declaración de Variables
-base, i[1-n], alt, i[1-n], area, d[1-n]
+Ejemplo 3.7 <br/> <p>Diseñar un algoritmo para calcular el área de un triángulo</p>
+INICIO   
+   //Declaración de Variables<br/>
+<p>valor_bas , valor_alt , Area_tri i,(1-n) </p>
 
-Inicialización de Variables
-base<-0, alt<-0, area<-0
+   //Inicialización de Variables.<br/>
+<p>valor_bas<-0,valor_alt<-0,Area_tri<-0</p>
 
-Entrada de datos
+   //Entrada de datos<br/>
+<<"Ingresar el valor de la base del triangulo:"<br/>
+>>valor_bas<br/>
+<<"Ingresar el valor de la altura del triangulo:"<br/>
+>>valor_alt<br/>
+ Area_tri<-(valor_bas*valor_alt)/2<br/>
+<<"El area del triangulo es:" + Area_tri.<br/>
 Inicio
 
 
