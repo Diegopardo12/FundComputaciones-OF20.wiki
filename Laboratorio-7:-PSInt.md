@@ -1,15 +1,1 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-![](https://drive.google.com/file/d/1atFnkVNJ7c4TSve8X2Ekbz9_TRc80l_m/view?usp=sharing)
+![](https://github.com/Diegopardo12/FundComputaciones-OF20/blob/master/Sin%20t%C3%ADtulo.png)
