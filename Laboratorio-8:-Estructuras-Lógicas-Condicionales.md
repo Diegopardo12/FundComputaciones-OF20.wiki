@@ -6,25 +6,27 @@ PARALELO: A.<br/>
 ASIGNATURA: Fundamentos Computacionales.<br/>
 TEMA: Estructuras Lógicas Condicionales.<br/>
 
-3.10 Ejercicios propuestos
-10.1 Condicionales
+## 3.10 Ejercicios propuestos
+### 3.10.1 Condicionales
 
-Ejercicio a
+**a) Si un ángulo es igual a 90 grados, imprima el mensaje “El ´angulo es un
+´angulo recto”; de lo contrario imprima el mensaje “El ´angulo no es un
+´angulo recto”**
 
-Declaración de Variables
-a, i(0-n)
+//Declaración de Variables <br/>
+val_rec,i(0-n)
 
-Inicialización de Variables
-a<-0
+//Inicialización de Variables<br/>
+val_ang<-0
 
-Entrada de datos
-Inicio
+//Entrada de datos<br/>
+    Inicio
 
 <<"Ingrese el valor del angulo"
 
-a
+>>val_ang
 
-Si (a==90)entonces
+Si (val_rec==90)entonces
 
 <<"El ángulo es un ángulo recto"
 
@@ -36,22 +38,24 @@ Fin_si
 
 Fin
 
-Ejercicio b
+**b) Si la temperatura está por encima de 100 grados, despliegue el mensaje
+“arriba del punto de ebullición del agua”; de lo contrario despliegue el
+mensaje “abajo del punto de ebullición del agua”.**
 
-Declaración de Variables
-t, d(o-n)
+//eclaración de Variables<br/>
+temp, d(o-n)
 
-Inicialización de Variables
-t<-0
+//Inicialización de Variables<br/>
+temp<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese la temperatura"
 
-t
+>>temp
 
-Si (t>100)entonces
+Si (temp>100)entonces
 
 <<"Arriba del punto de ebullición del agua"
 
@@ -63,57 +67,59 @@ Fin_si
 
 Fin
 
-Ejercicio c
+**c) Si el número es positivo, sume al número sumpos, sino sume el número
+a sumneg.**
 
-Declaración de Variables
-n, sumpos, sumneg, i(0-n)
+//Declaración de Variables<br/>
+num, sumpos, sumneg, i(0-n)
 
-Inicialización de Variables
-n<-0, sumpos<-0, sumneg<-0
+//Inicialización de Variables<br/>
+num<-0, sumpos<-0, sumneg<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese el 1er numero"
 
-n
+>>num
 
 <<"Ingrese el 2do numero"
 
-sumpos
+>>sumpos
 
 <<"Ingrese el 3er numero"
 
-sumneg
+>>sumneg
 
-Si(n>0)entonces
+Si(num>0)entonces
 
-n<-n+sumpos
+num<-num + sumpos
 
 SiNo
 
-n<-n+sumneg
+num<-num + sumneg
 
 Fin_si
 
 Fin
 
-Ejercicio d
+**d) Si la pendiente es menor que 0.5, fije la variable flag en 0; de lo contrario
+fijar flag en 1.**
 
-Declaración de Variables
-p, d(0-n), flag, i(0-1)
+//Declaración de Variables<br/>
+pendient, d(0-n), flag, i(0-1)
 
-Inicialización de Variables
-p<-0, flag<-0
+//Inicialización de Variables<br/>
+pendient<-0, flag<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese el valor de la pendiente"
 
-p
+pendient
 
-Si(p<0.5)entonces
+Si(pendient<0.5)entonces
 
 flag<-0
 
@@ -125,20 +131,21 @@ Fin_si
 
 Fin
 
-Ejercicio e
+**e) Si la edad es mayor que 18, muestre el mensaje “La persona es mayor de
+edad”; en caso contrario, muestre “La persona es menor de edad”.**
 
-Declaración de Variables
+//Declaración de Variables<br/>
 edad, i(0-120)
 
-Inicialización de Variables
+//Inicialización de Variables<br/>
 edad<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese la edad de la persona"
 
-edad
+>>edad
 
 Si(edad>=18)entonces
 
@@ -152,22 +159,22 @@ Fin_si
 
 Fin
 
-Ejercicio f
+**f ) Si el ingreso es ‘F’, muestre el mensaje “Es una mujer”; en caso contrario,
+“Es un hombre”.**
+//Declaración de Variables<br/>
+sex, x(1)
 
-Declaración de Variables
-sexo, x(1)
+//Inicialización de Variables<br/>
+sex<-0
 
-Inicialización de Variables
-sexo<-0
-
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese su sexo (F) si es Mujer y (M) si es Hombre"
 
-sexo
+>>sex
 
-Si(sexo==f)
+Si(sex==F)
 
 <<"Es una mujer"
 
@@ -179,26 +186,28 @@ Fin_si
 
 Fin
 
-Ejercicio g
+**g) Si la diferencia entre voltios1 y voltios2 es menor que 0.001, fije la variable
+aprox en 0, de lo contrario calcule aprox como la cantidad (voltios1 −
+voltios2)/2.0.**
 
-Declaración de Variables
-voltio1, voltio2, a, b, aprox, d(0-n)
+//Declaración de Variables<br/>
+volt_1, volt_2, a, b, aprox, d(0-n)
 
-Inicialización de Variables
-voltio1<-0, voltio2<-0, a<-0.001, b<-0, aprox<-0
+//Inicialización de Variables<br/>
+volt_1<-0, volt_2<-0, a<-0.001, b<-0, aprox<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese el voltio 1"
 
-voltio1
+>>volt_1
 
 <<"Ingrese el voltio 2"
 
-voltio2
+>>volt_2
 
-b<-voltio1-voltio2
+b<-volt_1-volt_2
 
 Si(b<a)entonces
 
@@ -206,28 +215,29 @@ aprox<-0
 
 SiNo
 
-aprox<-((voltio1-voltio2)/2)
+aprox<-((volt_1-volt_2)/2)
 
 Fin_si
 
 Fin
 
-Ejercicio h
+**h) Si la frecuencia es superior a 60, despliegue el mensaje “La frecuencia es
+demasiado alta”.**
 
-Declaración de Variables
-f, i(0-n)
+//Declaración de Variables<br/>
+frec, i(0-n)
 
-Inicialización de Variables
-f<-0
+//Inicialización de Variables<br/>
+frec<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese la frecuencia"
 
-f
+>>frec
 
-Si(f>60)entonces
+Si(frec>60)entonces
 
 "La frecuncia es demasiado alta"
 
@@ -235,86 +245,85 @@ Fin_si
 
 Fin
 
-Ejercicio i
+**i ) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como
+(temp1 − temp2) ∗ 0.01.**
+//Declaración de Variables<br/>
+temp_1, temp_2, error, a, d(0-n)
 
-Declaración de Variables
-temp1, temp2, error, a, d(0-n)
+//Inicialización de Variables<br/>
+temp_1<-0, temp_2<-0, error<-0, a<-0
 
-Inicialización de Variables
-temp1<-0, temp<-0, error<-0, a<-0
-
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese la temperatura 1"
 
-temp1
+>>temp_1
 
-<<"INgrese la temperatura 2"
+<<"Ingrese la temperatura 2"
 
-temp2
+>>temp_2
 
-a<-(temp1-temp2)
+a<-(temp_1-temp_2)
 
 Si(a>2.4)entonces
 
-error<-((temp1-temp2)*0.01)
+error<-((temp_1-temp_2)*0.01)
 
 Fin_si
 
 Fin
 
-Ejericio j
+**j ) Si la diferencia entre teorico y experimental excede en 5, calcule error como (teorico − experimental) ∗ 100/teorico.**
+//Declaración de Variables<br/>
+teoric, experiment, error, a, d(0-n)
 
-Declaración de Variables
-teorico, experimental, error, a, d(0-n)
+//Inicialización de Variables<br/>
+teoric<-0, experiment<-0, error<-0, a<-0
 
-Inicialización de Variables
-teorico<-0, experimental<-0, error<-0, a<-0
-
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese teorico"
 
-teorico
+>>teoric
 
 <<"Ingrese experimental"
 
-experimental
+>>experiment
 
-a<-(teorico-experimental)
+a<-(teoric-experiment)
 
 Si(a>5)entonces
 
-error<-((teorico-experiemntal)*100)
+error<-((teoric-experiemnt)*100)
 
 Fin_si
 
 Fin
 
-Ejercicio k
+**k) Si x es mayor que y y z es menor que 20, lea un valor para p.**
 
-Declaración de Variables
+//Declaración de Variables<br/>
 x, y, z, p, i(0-n)
 
-Inicialización de Variables
+//Inicialización de Variables<br/>
 x<-0, y<-0, z<-0, p<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese el valor de x"
 
-x
+>>x
 
 <<"Ingrese el valor de y"
 
-y
+>>y
 
 <<"Ingrese valor de z"
 
-z
+>>z
 
 Si(x<y)entonces
 
@@ -322,7 +331,7 @@ Si(z<20)entonces
 
 <<"Ingrese el valor de p"
 
-p
+>>p
 
 Fin_si
 
@@ -330,38 +339,40 @@ Fin_si
 
 Fin
 
-Ejercicio l
+**l ) Si la distancia es mayor que 20 y es menor que 35, lea un valor para tiempo.**
 
-Declaración de Variables
-d, t, i(0-n)
+//Declaración de Variables<br/>
+distan, tiem, i(0-n)
 
-Inicialización de Variables
-d<-0, t<-0
+//Inicialización de Variables<br/>
+distan<-0, tiem<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese el valor de la distancia"
 
-d
+>>distan
 
-Si(d>20)&&(d<35)entonces
+Si(distan>20)&&(distan<35)entonces
 
 <<"Ingrese el valor de tiempo"
 
-t
+>>tiem
 
 Fin_si
 
-Ejercicio 2
+**2. Haga un algoritmo que dada una fecha entre 01/01/1990 al 31/12/2010, determine si es correcta o incorrecta. Tenga en cuenta los a˜nos bisiestos.**
+**Entrada:** El día, mes y año de una fecha.
+**Salida:** Deberá decir si la fecha ingresada es válida o no.
 
-Declaración de Variables
+//Declaración de Variables<br/>
 dia, i(1-31), mes, i(1-12), año, i(1990-2010)
 
-Inicialización de Variables
+//Inicialización de Variables<br/>
 dia<-0, mes<-0, año<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese el dia"
@@ -382,50 +393,57 @@ Si(mes<=12)entonces
 
 Si(año>=1990)&&(año>=2010)
 
-Ejercicio 3*
+**3. Haga un algoritmo que dado dos n´umeros determine si uno es divisor del otro.**
+**Entrada:** Dos números enteros.
+**Salida:** Si el número menor es o no divisor del otro.
 
-Declaración de Variables
+//Declaración de Variables<br/>
 a, b, i(0-n)
 
-Inicialización de Variables
+//Inicialización de Variables<br/>
 a<-0, b<-0
 
-Entrada de datos
+//Entrada de datos<br/>
 Inicio
 
 <<"Ingrese el 1er numero"
 
-a
+>>a
 
 <<"Ingrese el 2do numero"
 
-b
+>>b
 
 Si(a MOD b =0)entonces
 
-<<"El numero "+a, "si es divisible para: "+b
+<<"El numero "+a, "si es divisible para: " +b
 
 SiNo
 
-<<"El numero "+a, "no es divisible para: "+b
+<<"El numero "+a, "no es divisible para: " +b
 
 Fin_si
 
 Fin
 
-Ejercicio 4
-
+**4. Escriba un algoritmo para calcular el valor de la presión en libras por pulgada cuadrada (psi) de una onda descrita como sigue:**<br/>
+* Para tiempo, t, igual a o menor que 35 segundos, la presión es 0.46t psi, y para tiempo mayor que 35 segundos la presión es 0.19t + 9.45 psi.
+* El programa deberá pedir el tiempo como entrada y deberá desplegar la
+presión como salida.
+Entrada: El tiempo
+Salida: Presión en psi.
+//Declaración de variables<br/>
 t, i(1-60)
 
 p, d(0-n)
-
+//Inicialización de variables<br/>
 t<-0, p<-0
 
-//Proceso
+//Proceso<br/>
 
 <<"Ingrese el tiempo"
 
-t
+>>t
 
 Si(t<=35)entonces
 
