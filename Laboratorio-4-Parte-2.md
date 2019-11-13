@@ -1,4 +1,4 @@
-##Universidad Tecnica Particular de Loja
+# Universidad Tecnica Particular de Loja<br/> 
 NOMBRE: Diego Alejandro Pardo Alberca<br/>                                                                                          
 FECHA: Loja,21 de octubre de 2019 <br/> 
 PARALELO: A<br/> 
