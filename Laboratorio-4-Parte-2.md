@@ -1,9 +1,9 @@
-Universidad Tecnica Particular de Loja
-NOMBRE: Diego Alejandro Pardo Alberca                                                                                          
-FECHA: Loja,21 de octubre de 2019 
-PARALELO: A
-ASIGNATURA: Fundamentos Matematicos.
-TEMA:  Operadores y reglas de precedencia.
+##Universidad Tecnica Particular de Loja
+NOMBRE: Diego Alejandro Pardo Alberca<br/>                                                                                          
+FECHA: Loja,21 de octubre de 2019 <br/> 
+PARALELO: A<br/> 
+ASIGNATURA: Fundamentos Computacionales.<br/> 
+TEMA:  Operadores y reglas de precedencia.<br/> 
 
 •	Desarrollar los ejercicios del libro Felipe Ramirez. Capitulo 5, pág. 83 - Ejercicios 05.01 - 05.02 (1, 2 y 3)
 EJERCICIO 05.01
