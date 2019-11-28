@@ -53,14 +53,16 @@ v_alt, v_menor; i(0-n)
 <<"Ingrese el numero de valores que desea calcular: "
 >>n 
         
-for(c = 1;c <= n; c++){
-    <<("Ingrese el valor del numero: ")
+Para(c = 1;c <= n; c++)hacer
+    <<"Ingrese el valor del numero: "
     >>valores
-    para(valores%5==0)hacer
-    mult_5= mult_5+1;
-    fin_para    
-    Si(valores > v_alt)entonces
-                
+
+    Para(valores%5==0)hacer
+
+        mult_5= mult_5+1;
+
+    Fin_para    
+    Si(valores > v_alt)entonces        
         v_alt = valores;
     Fin_Si
     si(valores < v_menor)entonces
@@ -68,7 +70,8 @@ for(c = 1;c <= n; c++){
         v_menor = valores
     Fin_si
 
-suma = suma + valores;
+suma = suma + valores
+Fin_para
 Fin.
 
 ### Diseñe una miniespecificación para resolver lo siguiente: Un vendedor ha realizado N ventas y desea saber cuántas fueron por 10,000 o menos, cuántas fueron por más de 10,000 pero por menos de 20,000, y cuánto fue el monto de las ventas de cada una y el monto global. Realice un algoritmo para determinar los totales.
