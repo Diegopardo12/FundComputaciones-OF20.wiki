@@ -124,6 +124,8 @@ califica d(0-n)<br/>
 alumnos <-0, alum_repro <- 0 , alum_apro <- 0 , califica <- 0<br/>
 <<"Ingrese la cantidad de alumnos a categorisar:"<br/>
 >>alumnos<br/>
+
+
 mientras que(c < alumnos)hacer<br/>
 <<"Ingrese la calificacion"<br/>
 >>califica<br/>
