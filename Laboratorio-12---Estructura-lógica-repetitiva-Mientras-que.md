@@ -129,6 +129,9 @@ alumnos <-0, alum_repro <- 0 , alum_apro <- 0 , califica <- 0<br/>
 mientras que(c < alumnos)hacer<br/>
 <<"Ingrese la calificacion"<br/>
 >>califica<br/>
+
+
+
 si(califica < 7)entonces<br/>
 alum_repro <- alum_repro + 1<br/>
 <<"La cantidad de alumnos reprobados es: ", alum_repro<br/>
