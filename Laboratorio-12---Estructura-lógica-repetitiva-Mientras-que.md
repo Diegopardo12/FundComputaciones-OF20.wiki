@@ -144,3 +144,6 @@ Fin_si<br/>
 cont <- cont + 1 <br/>
 Fin_Mientras<br/>
 Fin.<br/>
+## Del Libro de Mancilla, pág. 197, desarrollar los siguientes ejercicios:
+## Realizar en PSINT —> Pág. 190, ejercicios: 3.125, 3.126, 3.127
+ 
