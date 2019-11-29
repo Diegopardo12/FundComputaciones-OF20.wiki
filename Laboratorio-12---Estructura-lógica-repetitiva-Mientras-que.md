@@ -76,7 +76,7 @@ Fin.
 
 ### Diseñe una miniespecificación para resolver lo siguiente: Un vendedor ha realizado N ventas y desea saber cuántas fueron por 10,000 o menos, cuántas fueron por más de 10,000 pero por menos de 20,000, y cuánto fue el monto de las ventas de cada una y el monto global. Realice un algoritmo para determinar los totales.
 Inicio
-nicio ventas, lim, cont, vent, ve, mont i(o-n)
+ ventas, lim, cont, vent, ve, mont i(o-n)
 
 ventas<-0, lim<-0, cont<-1, vent<-0, ven<-0, mont<-0
 
@@ -118,3 +118,24 @@ Fin
 
 
 ### Realice una miniespecificación para leer las calificaciones de N alumnos y de- termine el número de aprobados y reprobados.
+Inicio<br/>
+alumnos,alum_repro,alum_apro,c i(0-n)<br/>
+califica d(0-n)<br/>
+alumnos <-0, alum_repro <- 0 , alum_apro <- 0 , califica <- 0
+<<"Ingrese la cantidad de alumnos a categorisar:"
+>>alumnos
+mientras que(c < alumnos)hacer
+<<"Ingrese la calificacion"
+>>califica
+si(califica < 7)entonces
+alum_repro <- alum_repro + 1
+<<"La cantidad de alumnos reprobados es: ", alum_repro
+Sino
+Si(califica >= 7)entonces
+alum_apro <- alum_apro + 1
+<<"La cantidad de alumnos aprobados es: ", alum_apro
+Fin_si
+Fin_si
+cont <- cont + 1 
+Fin_Mientras
+Fin.
