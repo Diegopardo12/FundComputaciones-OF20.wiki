@@ -121,21 +121,21 @@ Fin
 Inicio<br/>
 alumnos,alum_repro,alum_apro,c i(0-n)<br/>
 califica d(0-n)<br/>
-alumnos <-0, alum_repro <- 0 , alum_apro <- 0 , califica <- 0
-<<"Ingrese la cantidad de alumnos a categorisar:"
->>alumnos
-mientras que(c < alumnos)hacer
-<<"Ingrese la calificacion"
->>califica
-si(califica < 7)entonces
-alum_repro <- alum_repro + 1
-<<"La cantidad de alumnos reprobados es: ", alum_repro
-Sino
-Si(califica >= 7)entonces
-alum_apro <- alum_apro + 1
-<<"La cantidad de alumnos aprobados es: ", alum_apro
-Fin_si
-Fin_si
-cont <- cont + 1 
-Fin_Mientras
-Fin.
+alumnos <-0, alum_repro <- 0 , alum_apro <- 0 , califica <- 0<br/>
+<<"Ingrese la cantidad de alumnos a categorisar:"<br/>
+>>alumnos<br/>
+mientras que(c < alumnos)hacer<br/>
+<<"Ingrese la calificacion"<br/>
+>>califica<br/>
+si(califica < 7)entonces<br/>
+alum_repro <- alum_repro + 1<br/>
+<<"La cantidad de alumnos reprobados es: ", alum_repro<br/>
+Sino<br/>
+Si(califica >= 7)entonces<br/>
+alum_apro <- alum_apro + 1<br/>
+<<"La cantidad de alumnos aprobados es: ", alum_apro<br/>
+Fin_si<br/>
+Fin_si<br/>
+cont <- cont + 1 <br/>
+Fin_Mientras<br/>
+Fin.<br/>
