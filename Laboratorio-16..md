@@ -1,6 +1,6 @@
 ## UNIVERSIDAD TECNICA PARTICULAR DE LOJA.
 **Nombre:** Diego Alejandro Pardo Alberca.<br/>
-**Tema:** Ejercicios de matrices.
+**Tema:** Ejercicios de matrices.<br/>
 **Escriba un algoritmo que calcule la suma de los elementos de la diagonal principal de una matriz n × n.
 Entrada:**
 
